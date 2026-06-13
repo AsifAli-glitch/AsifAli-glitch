@@ -31,5 +31,5 @@
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME
+- LinkedIn: www.linkedin.com/in/asif-ali-58260a307
 - Email: asifali.ai.dev@gmail.com
